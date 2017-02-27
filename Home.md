@@ -1,4 +1,4 @@
-<table>
+<table width=100%>
   <tr></tr>
   <tr>
     <td colspan=2 align=center><h1 align="center">惜缘之路</h1></td>
@@ -38,7 +38,7 @@
   </tr>
   <tr>
     <td>
-    <img width=90% height=90% src="https://github.com/ac8/img/raw/master/footer.gif"></img>
+    <img width=100% height=100% src="https://github.com/ac8/img/raw/master/footer.gif"></img>
     </td>
   </tr>
 </table>
