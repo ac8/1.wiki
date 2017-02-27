@@ -1,3 +1,1 @@
-Welcome to the 1 wiki!
-
-<script type="text/javascript">document.write("https://github.com/ac8/jd/wiki");</script>
+<h1 align="center">惜缘之路</h1>
