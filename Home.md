@@ -1,7 +1,7 @@
 <table align="center" width=100%>
   <tr></tr>
   <tr>
-    <td colspan=2 align=center><font size="20px" color="#4590a3">惜缘之路</font></td>
+    <td colspan=2 align=center><h1 style="color:#4590a3;">惜缘之路</h1></td>
   </tr>
    <tr>
     <td colspan=2 align=center>
