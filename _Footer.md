@@ -1,1 +1,1 @@
-<img src="https://github.com/ac8/img/raw/master/foot.gif"></img>
+<img src="https://github.com/ac8/img/blob/master/footer.gif"></img>
