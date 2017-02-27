@@ -13,8 +13,8 @@
       <a href="#" target="_blank"><b>**入口地址一**</b></a><br/>
       <a href="#" target="_blank"><b>**入口地址二**</b></a><br/>
       <a href="#" target="_blank"><b>**入口地址三**</b></a><br/>
-      如果直接点击如打不开，请换一个浏览器试试！<br，>
-      推荐非国产浏览器，如谷歌Chrome或Firefox火狐浏览器。
+      如果直接点击如打不开，请换一个浏览器试试！<br/>
+      推荐非国产浏览器，如谷歌Chrome或Firefox火狐浏览器。<br/><br/>
     </td>
   </tr>
   <tr>
@@ -31,7 +31,7 @@
   </tr>
   <tr>
     <td colspan=2 align=center>
-      本页面网址是“惜缘之路”永久网址，请记的收藏哦！<br />
+      <br/>本页面网址是“惜缘之路”永久网址，请记的收藏哦！<br />
       请珍惜我们的缘份，架起真相的回归之路吧！
     </td>
   </tr>
