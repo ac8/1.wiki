@@ -32,13 +32,13 @@
   </tr>
   <tr>
     <td colspan=2 align=center>
-      <img width=90% height=90% src="https://github.com/ac8/img/raw/master/phone.gif"></img>本页面网址是“惜缘之路”永久网址，请记的收藏哦！<br />
+      <img height=90% src="https://github.com/ac8/img/raw/master/phone.gif"></img>本页面网址是“惜缘之路”永久网址，请记的收藏哦！<br />
       请珍惜我们的缘份，架起真相的回归之路吧！
     </td>
   </tr>
   <tr>
     <td>
-    <img src="https://github.com/ac8/img/raw/master/footer.gif"></img>
+    <img width=90% height=90% src="https://github.com/ac8/img/raw/master/footer.gif"></img>
     </td>
   </tr>
 </table>
