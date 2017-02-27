@@ -8,13 +8,13 @@
       <a href="#" target="_blank">入口地址一</a><br/>
       <a href="#" target="_blank">入口地址二</a><br/>
       <a href="#" target="_blank">入口地址三</a><br/>
-      如果直接点击如打不开，请换一个浏览器试试！</ br>
+      如果直接点击如打不开，请换一个浏览器试试！<br，>
       推荐非国产浏览器，如谷歌Chrome或Firefox火狐浏览器。
     </td>
   </tr>
   <tr>
     <td colspan=2 align=center>
-      请点击下面“下载地址”下载翻墙软件（电脑版和安卓版）</ br>
+      请点击下面“下载地址”下载翻墙软件（电脑版和安卓版）<br/>
       自动更新，一键操作，一劳永逸！
     </td>
   </tr>
