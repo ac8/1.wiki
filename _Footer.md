@@ -1,1 +1,0 @@
-<img src="https://github.com/ac8/img/blob/master/footer.gif"></img>
