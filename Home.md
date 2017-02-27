@@ -1,5 +1,4 @@
-<table align="center" width=100%>
-  <tr></tr>
+<table align="center">
   <tr>
     <td colspan=2 align=center><h1>惜缘之路</h1></td>
   </tr>
