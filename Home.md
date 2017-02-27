@@ -13,32 +13,17 @@
     </td>
   </tr>
   <tr>
-    <td colspan=2 align=center>请点击下面“翻墙软件”下载自由门及无界</td>
+    <td colspan=2 align=center>请点击下面“翻墙软件”下载自由门及无界（电脑版和安卓版）</td>
   </tr>
   <tr>
     <td colspan=2 align=center>
-      安卓版 <a href="https://raw.githubusercontent.com/ogate/up/master/ogate.apk" 
-
-target="_blank">https://git.io/ogatea</a><br/>
-      电脑版 <a href="https://raw.githubusercontent.com/ogate/up/master/ogatew.zip" 
-
-target="_blank">https://git.io/ogatew</a><br/>
-      本页面 <a href="https://github.com/ogate/ogate/blob/master/README.md?ogSelf" 
-
-target="_blank">https://github.com/ogate/ogate</a><br>
-      海外直连 <a href="http://ogate.org/ogUP.aspx?name=oGate&from=ogGito" 
-
-target="_blank">http://ogate.org</a><br/>
+      <a href="#" target="_blank">翻墙软件</a><br/>
     </td>
   </tr>
   <tr>
-    <td colspan=2 align=center><a href="https://d24jeltgi65p4q.cloudfront.net/?from=ogGit" 
-
-target="_blank"><img 
-
-src="https://cloud.githubusercontent.com/assets/11880933/15631437/70d0a74e-259d-11e6-946f-
-
-6237b4b657bd.jpg" /></a></td>
+    <td colspan=2 align=center>
+      <a href="#" target="_blank"><img src="https://cloud.githubusercontent.com/assets/11880933/15631437/70d0a74e-259d-11e6-946f-6237b4b657bd.jpg" /></a>
+    </td>
   </tr>
   <tr>
     <td colspan=2 align=center>
