@@ -10,8 +10,8 @@
   </tr>
  <tr>
     <td colspan=2 align=center>
-      <a href="#" target="_blank"><h6>入口地址一</h6></a><br/>
-      <a href="#" target="_blank">入口地址二</a><br/>
+      <a href="#" target="_blank"><b>入口地址一</b></a><br/>
+      <a href="#" target="_blank">**入口地址二**</a><br/>
       <a href="#" target="_blank">入口地址三</a><br/>
       如果直接点击如打不开，请换一个浏览器试试！<br，>
       推荐非国产浏览器，如谷歌Chrome或Firefox火狐浏览器。
