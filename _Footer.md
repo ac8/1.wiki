@@ -1,1 +1,1 @@
-压顶地板砖地
+<img src="https://github.com/ac8/img/raw/master/foot.gif"></img>
