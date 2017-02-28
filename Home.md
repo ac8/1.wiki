@@ -25,8 +25,8 @@
   </tr>
   <tr>
     <td colspan=2 align=center>
-      <a href="#" target="_blank"><b>**下载地址一**</b></a><br/>
-      <a href="#" target="_blank"><b>**下载地址二**</b></a><br/>
+      <a href="https://bit.ly/2mGMsZR" target="_blank"><b>**下载地址一**</b></a><br/>
+      <a href="https://bit.ly/2mBAqB5" target="_blank"><b>**下载地址二**</b></a><br/>
     </td>
   </tr>
   <tr>
