@@ -1,6 +1,6 @@
 <table align="center">
   <tr>
-    <td colspan=2 align=center><img width=30% height=30% src="https://github.com/ac8/img/raw/master/logo.png"></img></td>
+    <td colspan=2 align=center><img width=40% height=40% src="https://github.com/ac8/img/raw/master/logo.png"></img></td>
   </tr>
    <tr>
     <td colspan=2 align=center>
