@@ -11,7 +11,7 @@
  <tr>
     <td colspan=2 align=center>
       <a href="https://bit.ly/2luW227" target="_blank"><b>**入口地址一**</b></a><br/>
-      <a href="https://bit.ly/2m38xoy" target="_blank"><b>**入口地址二**</b></a><br/>
+      <a href="http://kb55.0fees.us" target="_blank"><b>**入口地址二**</b></a><br/>
       <a href="https://bit.ly/2l84gRn" target="_blank"><b>**入口地址三**</b></a><br/>
       如链接失效，请换一个浏览器或另一个时段再试！<br/>
       推荐非国产浏览器，如谷歌Chrome或Firefox火狐浏览器。<br/><br/>
